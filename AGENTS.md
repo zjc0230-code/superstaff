@@ -1,5 +1,7 @@
 # Repository Guidelines
 
+本仓是上游 fork：目录保持上游结构。安全红线、质量门禁、合规要求遵守 Skill `jayce-engineering-standards`。
+
 ## Project Structure & Module Organization
 
 SuperStaff combines a Python 3.11+ FastAPI service with a React/TypeScript console. Backend application code lives in `backend/app/`; entry points such as `backend/single_port_app.py` support the desktop and single-port runtime. Backend tests are in `backend/tests/`, and the supported conversation runtime is Harness v2. Frontend code is in `frontend-enterprise/src/`, with static assets in `frontend-enterprise/public/` and colocated `*.test.ts` or `*.test.tsx` files. Use `scripts/` for development lifecycle tooling and `packaging/` for platform release assets.
